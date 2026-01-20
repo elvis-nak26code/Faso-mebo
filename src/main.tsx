@@ -20,7 +20,7 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
       <BrowserRouter>
             <Routes>
-                <Route path='/' element={<TBDord/>}>
+                <Route path='/' element={<Connection/>}>
                     <Route path='/' element={<Global/>}/>
                     <Route path='projet' element={<Projets/>}/>
                     <Route path='materiaux' element={<GestionMateriaux/>}/>
