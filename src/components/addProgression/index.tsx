@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Toast from "../tast";
+const API_URL = import.meta.env.VITE_API_URL;
 
 type AddProgressionModalProps = {
   projetId: string;
@@ -31,7 +32,7 @@ export default function AddProgressionModal({ projetId }: AddProgressionModalPro
       const token = localStorage.getItem("token");
 
       const res = await fetch(
-        `http://localhost:3000/api/edit/projets/${projetId}/progression`,
+        `${API_URL}/api/edit/projets/${projetId}/progression`,
         {
           method: "POST",
           headers: {

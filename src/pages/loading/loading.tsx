@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useUser } from "../../context/useUser";
+const API_URL = import.meta.env.VITE_API_URL;
 
 export default function Loadin() {
     const { user, loading, fetchUser } = useUser();
@@ -16,7 +17,7 @@ export default function Loadin() {
         }
 
         try {
-            const response = await fetch("http://localhost:3000/api/edit/isConnected", {
+            const response = await fetch(`${API_URL}/api/edit/isConnected`, {
                 method: "GET",
                 headers: {
                     "Authorization": `Bearer ${token}`,
